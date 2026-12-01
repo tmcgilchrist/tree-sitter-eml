@@ -130,7 +130,7 @@ jobs:
           tree-sitter-ref: ${{needs.versions.outputs.tree-sitter}}
 
       - name: Parse example files
-        uses: tree-sitter/parse-action@v4
+        uses: tree-sitter/parse-action@v5
         with:
           files: test/files.txt
 
